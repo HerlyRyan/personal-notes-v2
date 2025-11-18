@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+:root {
+  --background-color: oklch(66.6% 0.179 58.318);
+  --text-color: oklch(66.6% 0.179 58.318);
+  --hover-color: oklch(79.48% 0.12557 64.239);
+}
+
+[data-theme="dark"] {
+  --text-color: #101828;
+  --background-color: #101828;
+  --hover-color: #0041c3;
+}
+
+* {
+  transition: background 0.3s ease-in;
+}
+
+.switch-bg {
+  background-color: var(--background-color);
+}
+
+.switch-border {
+  border-color: var(--background-color);
+}
+
+.switch-text {
+  color: var(--text-color);
+}
+
+button.switch-bg:hover {
+  background-color: var(--hover-color);
+}
+
+button.switch-border:hover {
+  background-color: var(--background-color);
+  color: white;
+}
